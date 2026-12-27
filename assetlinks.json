@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.sensational_flan_909b39.twa",
+        "sha256_cert_fingerprints": ["21:41:F7:3F:48:6A:84:0F:9E:5D:95:8D:EF:E4:66:23:8B:D0:9D:CC:A9:3E:63:C6:51:24:60:4F:08:C5:E2:FD"]
+      }
+    }]
